@@ -27,41 +27,6 @@
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,git,github,figma" />
 </p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Liwin-M&show_icons=true&theme=tokyonight" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Liwin-M&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 🔥 GitHub Streak
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Liwin-M&theme=tokyonight" />
-</p>
-
----
-
-## ⭐ Featured Projects
-
-### 🔹 **Project 1 – Responsive Portfolio Website**
-A modern portfolio built with React, animations, and responsive design.  
-👉 *Add your project link here*
-
-### 🔹 **Project 2 – JavaScript Slider Component**
-Lightweight slider with auto-slide & touch support.  
-👉 *Add your project link here*
-
-### 🔹 **Project 3 – Bootstrap Dashboard UI**
-Clean admin dashboard using HTML, CSS, JS & Bootstrap.  
-👉 *Add your project link here*
-
----
-
 ## 📬 Connect With Me
 <p>
   <a href="#"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
